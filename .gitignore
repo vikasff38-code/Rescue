@@ -1,3 +1,19 @@
+# Java and Maven
+target/
+*.class
+.mvn/
+mvnw
+mvnw.cmd
+
+# Node
 node_modules/
 dist/
-.vite/
+.env
+.env.local
+*.log
+
+# IDE and operating system
+.idea/
+.vscode/
+*.iml
+.DS_Store
